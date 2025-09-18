@@ -1,0 +1,73 @@
+{
+  "submissions": [
+    {
+      "id": "a82f",
+      "fullName": "Daniel Udeh",
+      "email": "danieludeh0077@yahoo.com",
+      "phoneNumber": "09048947208",
+      "companyName": "",
+      "solutionType": [
+        "Web Application",
+        "Mobile Application",
+        "Software Solution"
+      ],
+      "projectDescription": "Hello",
+      "contactMethod": "call"
+    },
+    {
+      "id": "3e20",
+      "fullName": "Daniel Udeh",
+      "email": "danieludeh0077@yahoo.com",
+      "phoneNumber": "09048947208",
+      "companyName": "",
+      "solutionType": [
+        "Mobile Application",
+        "Web Application",
+        "Software Solution"
+      ],
+      "projectDescription": "ssssssss",
+      "file": {},
+      "contactMethod": "chat"
+    },
+    {
+      "id": "34a9",
+      "fullName": "Daniel Udeh",
+      "email": "danieludeh0077@yahoo.com",
+      "phoneNumber": "09048947208",
+      "companyName": "",
+      "solutionType": [
+        "Web Application",
+        "Mobile Application"
+      ],
+      "projectDescription": "dddddd",
+      "file": null,
+      "contactMethod": "chat"
+    },
+    {
+      "id": "f95c",
+      "name": "Daniel Udeh",
+      "email": "danieludeh0077@yahoo.com",
+      "message": "ddddddd"
+    },
+    {
+      "id": "f777",
+      "name": "Daniel Udeh",
+      "email": "danieludeh0077@yahoo.com",
+      "message": "hello"
+    },
+    {
+      "id": "639b",
+      "fullName": "Daniel Udeh",
+      "email": "danieludeh0077@yahoo.com",
+      "phoneNumber": "09048947208",
+      "companyName": "",
+      "solutionType": [
+        "Web Application",
+        "Mobile Application"
+      ],
+      "projectDescription": "ggdgg",
+      "file": null,
+      "contactMethod": "call"
+    }
+  ]
+}
